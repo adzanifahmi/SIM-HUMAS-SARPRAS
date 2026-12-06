@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0B2945">
+  <title>SIM-HUMAS &amp; SARPRAS — Portal Layanan Terpadu Kampus</title>
+  <link rel="stylesheet" href="css/style.css?v=2.0.0">
+</head>
+<body>
+  <!-- Bilah progres tipis di atas layar (hanya muncul saat panggilan jaringan terlihat) -->
+  <div id="bar-muat" class="bar-muat" aria-hidden="true"></div>
+
+  <!-- Top Utility Bar + Sticky Header (Mengadopsi Referensi Stitch SILARAS Kampus) -->
+  <header class="site-header" id="site-header">
+    <div class="utility-bar">
+      <div class="container utility-inner">
+        <span>Portal Resmi Layanan Media, Humas &amp; Sarana Prasarana Kampus</span>
+        <span class="utility-right">
+          <span id="status-mode-pill" class="mode-pill">Mode Cepat</span>
+          <span class="hide-sm">Sistem Informasi Terpadu</span>
+        </span>
+      </div>
+    </div>
+
+    <div class="navbar">
+      <div class="container nav-inner">
+        <a href="#/portal" class="brand" aria-label="SIM-HUMAS & SARPRAS">
+          <span class="brand-mark" data-ikon="building"></span>
+          <span class="brand-text">
+            <strong>SIM-HUMAS</strong>
+            <small>&amp; SARPRAS</small>
+          </span>
+        </a>
+
+        <!-- Navigasi Dropdown Utama (Desktop) -->
+        <nav class="nav-desktop" id="nav-desktop" aria-label="Navigasi Utama"></nav>
+
+        <!-- Aksi Kanan Navbar -->
+        <div class="nav-actions">
+          <button type="button" class="icon-btn" id="btn-segarkan" title="Segarkan Data Server" aria-label="Segarkan Data">
+            <span data-ikon="refresh"></span>
+          </button>
+          <button type="button" class="icon-btn" id="btn-tema" title="Mode Malam / Terang" aria-label="Ubah Tema">
+            <span data-ikon="moon" id="ikon-tema"></span>
+          </button>
+          <a href="#/ajukan" class="btn btn-teal btn-pill hide-sm" id="btn-cta-ajukan">
+            <span data-ikon="file-plus"></span>
+            <span>Ajukan Layanan</span>
+          </a>
+          <div id="user-menu-slot"></div>
+          <button type="button" class="icon-btn show-mobile-only" id="btn-menu-mobile" aria-label="Buka Menu">
+            <span data-ikon="menu"></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Drawer Navigasi Mobile -->
+  <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-backdrop" data-close-drawer></div>
+    <div class="mobile-drawer-panel">
+      <div class="mobile-drawer-head">
+        <strong>Navigasi Modul</strong>
+        <button type="button" class="icon-btn" data-close-drawer aria-label="Tutup Menu">
+          <span data-ikon="x"></span>
+        </button>
+      </div>
+      <div id="nav-mobile-list" class="mobile-drawer-body"></div>
+    </div>
+  </div>
+
+  <!-- Konten Utama SPA (Ditukar atomik oleh Router tanpa flicker) -->
+  <main id="isi" class="main-shell" tabindex="-1"></main>
+
+  <!-- Bottom Sticky Nav khusus Mobile -->
+  <nav class="mobile-bottom-nav" id="mobile-bottom-nav" aria-label="Navigasi Bawah">
+    <a href="#/portal" data-nav="portal"><span data-ikon="home"></span><span>Beranda</span></a>
+    <a href="#/ajukan" data-nav="ajukan"><span data-ikon="file-plus"></span><span>Ajukan</span></a>
+    <a href="#/tiket" data-nav="tiket"><span data-ikon="ticket"></span><span>Tiket</span></a>
+    <a href="#/jadwal" data-nav="jadwal"><span data-ikon="calendar"></span><span>Jadwal</span></a>
+  </nav>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>SIM-HUMAS &amp; SARPRAS</strong>
+        <p class="muted">Portal Layanan Terpadu Media, Humas &amp; Sarana Prasarana • Arsitektur REST GAS Scale Turbo 2</p>
+      </div>
+      <div class="footer-meta">
+        <span id="perf-badge" class="caption muted">Respons: —</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal Global & Slide-over Drawer -->
+  <div id="modal-root" class="modal-root" aria-hidden="true"></div>
+  <div id="drawer-root" class="drawer-root" aria-hidden="true"></div>
+  <!-- Toast Notifikasi -->
+  <div id="toast-root" class="toast-root" aria-live="polite"></div>
+
+  <!-- Skrip Inti (Tanpa CDN eksternal — muat instan) -->
+  <script defer src="js/config.js?v=2.0.0"></script>
+  <script defer src="js/ikon.js?v=2.0.0"></script>
+  <script defer src="js/grafik.js?v=2.0.0"></script>
+  <script defer src="js/logika.js?v=2.0.0"></script>
+  <script defer src="js/demo.js?v=2.0.0"></script>
+  <script defer src="js/api.js?v=2.0.0"></script>
+  <script defer src="js/router.js?v=2.0.0"></script>
+  <script defer src="js/pages-portal.js?v=2.0.0"></script>
+  <script defer src="js/pages-media.js?v=2.0.0"></script>
+  <script defer src="js/pages-sarpras.js?v=2.0.0"></script>
+  <script defer src="js/app.js?v=2.0.0"></script>
+</body>
+</html>
