@@ -9,6 +9,6 @@
 window.CONFIG = {
   GAS_API_URL: 'https://script.google.com/macros/s/AKfycbwuyVFtv4gPFGp7hr5oK_znN1hPoza78TwN84KcSR9T0SVT0vfhmpuMo9C6Uj4bX0-ERw/exec',
   USE_MOCK: true,
-  FALLBACK_MOCK: false,
+  FALLBACK_MOCK: true,
   APP_VERSION: '2.0.0-turbo2'
 };
